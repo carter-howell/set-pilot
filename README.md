@@ -39,23 +39,11 @@ The optional hosted MCP connector uses an account authorization flow so each ass
 
 ![Set Pilot searchable exercise library](media/exercise-library.jpg)
 
-## What I Learned
-
-This project gave me practice keeping a growing application consistent across personal and collaborative workflows. I worked through reusable planning components, shared-edit conflicts, exercise matching, account permissions, and the differences between a weekly plan and an individual workout log.
-
-It also gave me more experience with mobile web app behavior: home-screen installation, responsive forms, independent content scrolling, and keeping navigation stable when moving between pages.
-
 ## Mobile
 
 The same planner is available on a phone, with a persistent bottom navigation bar and home-screen installation instructions.
 
 ![Set Pilot mobile workout planner](media/mobile-planner.jpg)
-
-## Repository
-
-This is a public project showcase containing documentation and screenshots. The application source code is maintained privately.
-
-Screenshots show the signed-out interface with example input. Image attribution is listed in [media/CREDITS.md](media/CREDITS.md).
 
 ## Portfolio
 
