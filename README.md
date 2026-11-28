@@ -1,6 +1,6 @@
 # Set Pilot
 
-Status: Live web application · In active development
+Status: Working
 
 I built Set Pilot as a workout planning web app for organizing weekly routines, tracking training, and planning workouts with friends.
 
